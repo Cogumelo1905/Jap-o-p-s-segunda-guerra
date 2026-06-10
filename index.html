@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Japão Pós-Guerra — Empresas e Tecnologias</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">日本 · 復興</a>
+      <ul class="nav-links">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#contexto">Contexto</a></li>
+        <li><a href="#empresas">Empresas</a></li>
+        <li><a href="#tecnologias">Tecnologias</a></li>
+        <li><a href="#linha-do-tempo">Linha do Tempo</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="hero" id="inicio">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <span class="hero-tag">Feira de Ciências · História & Tecnologia</span>
+      <h1>O Renascimento Tecnológico do <em>Japão</em></h1>
+      <p>Como o país asiático se reconstruiu após a Segunda Guerra Mundial e se tornou uma potência global em inovação, indústria e tecnologia.</p>
+      <a href="#contexto" class="btn-primary">Explorar</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-number" data-target="1945">0</span>
+        <span class="stat-label">Fim da Guerra</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" data-target="1964">0</span>
+        <span class="stat-label">Tokyo Olympics</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" data-target="1989">0</span>
+        <span class="stat-label">Boom Econômico</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="section context" id="contexto">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contexto Histórico</span>
+        <h2>Do Destruição à Reconstrução</h2>
+      </div>
+      <div class="context-grid">
+        <div class="context-card fade-in">
+          <div class="context-icon">💥</div>
+          <h3>A Devastação (1945)</h3>
+          <p>Após a rendição em 15 de agosto de 1945, o Japão estava em ruínas. Cerca de 40% das cidades industriais foram destruídas, a economia colapsou e milhões de pessoas ficaram desabrigadas.</p>
+        </div>
+        <div class="context-card fade-in">
+          <div class="context-icon">🇺🇸</div>
+          <h3>Ocupação Americana</h3>
+          <p>Entre 1945 e 1952, os EUA administraram o Japão. Reformas agrárias, desmilitarização e investimentos na indústria pesada criaram as bases para a recuperação econômica.</p>
+        </div>
+        <div class="context-card fade-in">
+          <div class="context-icon">📈</div>
+          <h3>Milagre Econômico</h3>
+          <p>Décadas de 1950–1970: crescimento médio de 10% ao ano. O Japão passou de país devastado a segunda maior economia do mundo, superando a Alemanha e a França.</p>
+        </div>
+        <div class="context-card fade-in">
+          <div class="context-icon">🔬</div>
+          <h3>Foco em Tecnologia</h3>
+          <p>O governo japonês investiu pesadamente em educação, P&D e exportação de produtos de alta qualidade — a filosofia <em>kaizen</em> (melhoria contínua) guiou toda a indústria.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section companies" id="empresas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Grandes Empresas</span>
+        <h2>Os Gigantes da Reconstrução</h2>
+        <p>Empresas que nasceram ou floresceram no pós-guerra e moldaram a tecnologia mundial.</p>
+      </div>
+      <div class="companies-grid">
+        <article class="company-card fade-in" data-company="sony">
+          <div class="company-header">
+            <span class="company-logo">Sony</span>
+            <span class="company-year">1946</span>
+          </div>
+          <h3>Sony Corporation</h3>
+          <p>Fundada por Akio Morita e Masaru Ibuka em Tóquio. Revolucionou a eletrônica de consumo com o rádio transistor (1955), o Walkman (1979) e o PlayStation (1994).</p>
+          <ul class="company-highlights">
+            <li>Trinitron — TV a cores</li>
+            <li>CD e MiniDisc</li>
+            <li>PlayStation</li>
+          </ul>
+        </article>
+
+        <article class="company-card fade-in" data-company="toyota">
+          <div class="company-header">
+            <span class="company-logo">Toyota</span>
+            <span class="company-year">1937*</span>
+          </div>
+          <h3>Toyota Motor Corporation</h3>
+          <p>Expansão massiva pós-guerra. Criou o sistema de produção <em>Just-in-Time</em> e se tornou o maior fabricante de automóveis do mundo, símbolo de qualidade e eficiência.</p>
+          <ul class="company-highlights">
+            <li>Corolla — carro mais vendido</li>
+            <li>Lean Manufacturing</li>
+            <li>Hybrid Prius (1997)</li>
+          </ul>
+        </article>
+
+        <article class="company-card fade-in" data-company="honda">
+          <div class="company-header">
+            <span class="company-logo">Honda</span>
+            <span class="company-year">1948</span>
+          </div>
+          <h3>Honda Motor Co.</h3>
+          <p>Soichiro Honda começou reconstruindo motores para bicicletas. Tornou-se líder em motocicletas e automóveis, além de motores e robótica (ASIMO).</p>
+          <ul class="company-highlights">
+            <li>Super Cub — moto mais vendida</li>
+            <li>CVCC — motor limpo</li>
+            <li>Robô ASIMO</li>
+          </ul>
+        </article>
+
+        <article class="company-card fade-in" data-company="panasonic">
+          <div class="company-header">
+            <span class="company-logo">Panasonic</span>
+            <span class="company-year">1918*</span>
+          </div>
+          <h3>Panasonic (Matsushita)</h3>
+          <p>Konosuke Matsushita construiu um império de eletrodomésticos. Após a guerra, expandiu globalmente com TVs, rádios, baterias e sistemas industriais.</p>
+          <ul class="company-highlights">
+            <li>Technics — áudio</li>
+            <li>Baterias e painéis solares</li>
+            <li>Eletrônicos domésticos</li>
+          </ul>
+        </article>
+
+        <article class="company-card fade-in" data-company="nintendo">
+          <div class="company-header">
+            <span class="company-logo">Nintendo</span>
+            <span class="company-year">1889*</span>
+          </div>
+          <h3>Nintendo Co., Ltd.</h3>
+          <p>Começou fabricando cartas de baralho (<em>hanafuda</em>). Na década de 1980, reinventou os videogames com o NES e criou ícones como Mario e Zelda.</p>
+          <ul class="company-highlights">
+            <li>Game Boy (1989)</li>
+            <li>Super Nintendo</li>
+            <li>Switch</li>
+          </ul>
+        </article>
+
+        <article class="company-card fade-in" data-company="canon">
+          <div class="company-header">
+            <span class="company-logo">Canon</span>
+            <span class="company-year">1937*</span>
+          </div>
+          <h3>Canon Inc.</h3>
+          <p>Pioneira em câmeras e óptica de precisão. Após a guerra, liderou a revolução das câmeras SLR e depois das impressoras e equipamentos médicos.</p>
+          <ul class="company-highlights">
+            <li>Canon AE-1</li>
+            <li>Impressoras laser</li>
+            <li>Equipamentos médicos</li>
+          </ul>
+        </article>
+      </div>
+      <p class="footnote">* Empresa fundada antes da guerra, mas com expansão decisiva no pós-guerra.</p>
+    </div>
+  </section>
+
+  <section class="section tech" id="tecnologias">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Inovações</span>
+        <h2>Tecnologias que Mudaram o Mundo</h2>
+      </div>
+      <div class="tech-tabs">
+        <button class="tab-btn active" data-tab="eletronica">Eletrônica</button>
+        <button class="tab-btn" data-tab="automotiva">Automotiva</button>
+        <button class="tab-btn" data-tab="robotica">Robótica</button>
+        <button class="tab-btn" data-tab="informatica">Informática</button>
+      </div>
+      <div class="tab-content active" id="eletronica">
+        <div class="tech-grid">
+          <div class="tech-item fade-in">
+            <h4>📻 Rádio Transistor (1955)</h4>
+            <p>Sony lançou o TR-55, um dos primeiros rádios portáteis do mundo, tornando a eletrônica acessível e portátil.</p>
+          </div>
+          <div class="tech-item fade-in">
+            <h4>📺 TV Trinitron (1968)</h4>
+            <p>Tecnologia de tubo de raios catódicos da Sony com cores mais vivas e imagem superior — dominou o mercado por décadas.</p>
+          </div>
+          <div class="tech-item fade-in">
+            <h4>🎵 Walkman (1979)</h4>
+            <p>Revolucionou a forma como as pessoas ouvem música, criando a cultura do "som pessoal" portátil.</p>
+          </div>
+          <div class="tech-item fade-in">
+            <h4>💿 Compact Disc (1982)</h4>
+            <p>Sony e Philips co-desenvolveram o CD, substituindo fitas cassete e vinil como padrão de áudio digital.</p>
+          </div>
+        </div>
+      </div>
+      <div class="tab-content" id="automotiva">
+        <div class="tech-grid">
+          <div class="tech-item fade-in">
+            <h4>🏭 Just-in-Time (1950s)</h4>
+            <p>Sistema Toyota de produção enxuta que elimina estoques, reduz desperdício e maximiza eficiência — copiado mundialmente.</p>
+          </div>
+          <div class="tech-item fade-in">
+            <h4>🚗 Corolla (1966)</h4>
+            <p>Carro compacto confiável que se tornou o veículo mais vendido da história, com mais de 50 milhões de unidades.</p>
+          </div>
+          <div class="tech-item fade-in">
+            <h4>🌿 Toyota Prius (1997)</h4>
+            <p>Primeiro carro híbrido em massa, inaugurando a era dos veículos ecológicos e eficientes em combustível.</p>
+          </div>
+          <div class="tech-item fade-in">
+            <h4>⚙️ Kaizen</h4>
+            <p>Filosofia de melhoria contínua aplicada em fábricas, onde cada trabalhador contribui para otimizar processos.</p>
+          </div>
+        </div>
+      </div>
+      <div class="tab-content" id="robotica">
+        <div class="tech-grid">
+          <div class="tech-item fade-in">
+            <h4>🤖 Unimate (1960s)</h4>
+            <p>Primeiro robô industrial comercial, usado em fábricas japonesas e americanas para soldagem e montagem.</p>
+          </div>
+          <div class="tech-item fade-in">
+            <h4>🦾 ASIMO (2000)</h4>
+            <p>Robô humanoide da Honda capaz de caminhar, subir escadas e interagir com humanos — marco da robótica.</p>
+          </div>
+          <div class="tech-item fade-in">
+            <h4>🏭 Fanuc</h4>
+            <p>Líder mundial em robôs industriais e automação de fábricas, com presença em linhas de montagem globais.</p>
+          </div>
+          <div class="tech-item fade-in">
+            <h4>🔧 Braços Robóticos</h4>
+            <p>Japão domina a fabricação de precisão com robôs que operam em microns de tolerância na eletrônica e automotiva.</p>
+          </div>
+        </div>
+      </div>
+      <div class="tab-content" id="informatica">
+        <div class="tech-grid">
+          <div class="tech-item fade-in">
+            <h4>🎮 Nintendo Famicom/NES (1983)</h4>
+            <p>Console que salvou a indústria de videogames após o crash de 1983 e popularizou jogos em casa.</p>
+          </div>
+          <div class="tech-item fade-in">
+            <h4>💾 DRAM (1970s–80s)</h4>
+            <p>Empresas japonesas (NEC, Toshiba, Hitachi) dominaram a produção de memória RAM, essencial para computadores.</p>
+          </div>
+          <div class="tech-item fade-in">
+            <h4>📱 Sharp e LCD (1970s)</h4>
+            <p>Sharp pioneira em displays LCD, tecnologia base para smartphones, TVs e monitores modernos.</p>
+          </div>
+          <div class="tech-item fade-in">
+            <h4>🎮 PlayStation (1994)</h4>
+            <p>Sony entrou no mercado de games e criou uma das plataformas mais influentes da história dos videogames.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section timeline" id="linha-do-tempo">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Cronologia</span>
+        <h2>Linha do Tempo</h2>
+      </div>
+      <div class="timeline-track">
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">1945</span>
+            <h4>Rendição e Ocupação</h4>
+            <p>Japão se rende. Início da ocupação americana e das reformas estruturais.</p>
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">1946</span>
+            <h4>Fundação da Sony</h4>
+            <p>Tókyo Tsushin Kogyo (depois Sony) é fundada em um prédio bombardeado.</p>
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">1950</span>
+            <h4>Guerra da Coreia</h4>
+            <p>Pedidos militares americanos impulsionam a indústria japonesa ("presente dos deuses").</p>
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">1955</span>
+            <h4>Rádio Transistor Sony</h4>
+            <p>Primeiro produto de exportação de sucesso da Sony para os EUA.</p>
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">1964</span>
+            <h4>Olimpíadas de Tóquio</h4>
+            <p>Japão mostra ao mundo sua modernização: Shinkansen, TV a cores e infraestrutura.</p>
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">1979</span>
+            <h4>Walkman</h4>
+            <p>Sony lança o ícone cultural que define uma geração.</p>
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">1983</span>
+            <h4>Nintendo NES</h4>
+            <p>Console revoluciona o entretenimento doméstico globalmente.</p>
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">1989</span>
+            <h4>Ápice Econômico</h4>
+            <p>Japão ultrapassa a URSS e se consolida como potência tecnológica mundial.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section conclusion">
+    <div class="container">
+      <div class="conclusion-box fade-in">
+        <h2>Legado e Impacto</h2>
+        <p>O Japão pós-guerra provou que um país devastado pode se reconstruir através da educação, disciplina industrial e inovação tecnológica. Empresas como Sony, Toyota e Nintendo não apenas recuperaram a economia japonesa — elas transformaram a forma como o mundo vive, trabalha e se diverte.</p>
+        <p class="conclusion-quote">"A qualidade não é um ato, é um hábito." — Aristóteles (filosofia adotada pelo <em>kaizen</em> japonês)</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Feira de Ciências · Japão Pós-Segunda Guerra Mundial</p>
+      <p class="footer-sub">Empresas, Tecnologias e o Milagre Econômico Japonês</p>
+      <p class="footer-author">Feito por <strong>𝕮𝖍𝖆𝖛𝖊𝖘</strong> · <a href="mailto:pedrochaves1905@gmail.com">pedrochaves1905@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
